@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#141413"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#2D2D2A" stroke-width="1.5"/>
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    fill="#F4F4F1"
+    font-family="ui-sans-serif, system-ui, -apple-system, sans-serif"
+    font-size="25"
+    font-weight="600"
+    letter-spacing="-0.05em"
+  >AQ</text>
+  <circle cx="51" cy="14" r="3" fill="#6BB89D"/>
+</svg>

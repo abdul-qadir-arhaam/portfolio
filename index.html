@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        const stored = localStorage.getItem('color-scheme');
+        if (stored === 'light' || stored === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = stored;
+        }
+      } catch {}
+    </script>
+
+    <title>Abdul Qadir Arhaam — Data Science, AI &amp; Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Abdul Qadir Arhaam, a final-year Computer Science (Data Science) student at Anjuman Institute of Technology (VTU) building practical software with Python, AI, and full-stack web technologies."
+    />
+    <meta name="author" content="Abdul Qadir Arhaam" />
+    <meta name="keywords" content="Abdul Qadir Arhaam, Data Science, AI Developer, Full-Stack Developer, Python, React, Flask, FastAPI, VTU, Bhatkal, Portfolio" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdul Qadir Arhaam — Data Science, AI &amp; Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building intelligent solutions through Data, AI &amp; Code. Explore projects in healthcare AI, OCR utilities, discovery platforms, and DBMS applications."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Abdul Qadir Arhaam — Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Final-year CSE (Data Science) student building practical software with Python, AI APIs, and modern web technologies."
+    />
+    <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0C0C0B" media="(prefers-color-scheme: dark)" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
